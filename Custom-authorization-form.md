@@ -19,3 +19,7 @@ Use the following parameters to connect to ShelterZoom Property DataBase:
   firebase.initializeApp(config);
 </script>
 ```
+Following the successful initialization you will need to authorize using firebase.auth().signInWithEmailAndPassword(email, password). 
+
+[More info about Firebase authorization could be found here](https://firebase.google.com/docs/auth/web/password-auth)
+
