@@ -17,7 +17,7 @@
 
 **Body:**
 
-```javascript 
+``` 
 {
 	SourceSystemID : ‘Source system ID, required’,
 	PropertyUniversalID : ‘Global property id, required’,
