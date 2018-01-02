@@ -9,5 +9,6 @@ where
 Add a bundle code: 
 <script src="https://shelterzoom.firebaseapp.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>
 
+
 **Important!**
 If pictures on your website are not linked using HTTPS please add your picture storage domain in admin section on ShelterZoom website.
