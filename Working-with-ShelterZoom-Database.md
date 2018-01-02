@@ -17,72 +17,71 @@
 
 **Body:**
 
-{
-SourceSystemID : ‘Source system ID, required’,
-PropertyUniversalID : ‘Global property id, required’,
-UnparsedAddress : ‘Property unparsed address, required’,
-InternetAddressDisplayYN : ‘Boolean flag’
-Country : ‘Country name’,
-City : ‘City name’,
-PostalCode : ‘Property postal code’,
-StateOrProvince : ‘Postal abbreviation for the state or province’,
-StreetName : ‘Street name’,
-StreetNumber  : ‘Street number (string)’,
-StreetNumberNumeric : ‘Street number (numeric)’,
-StreetSuffix  : ‘Street suffix’,
-StreetSuffixModifier : ‘Unique street suffix’,
-StreetDirPrefix : ‘The direction indicator’,
-StreetDirSuffix : ‘The direction indicator’,
-StreetAdditionalInfo : ‘’,
-PropertyPhoto : ‘Link to property photo’,
-ListAgentKey : ‘Listing agent unique key’,
-ListAgentFullName : ‘The full name of the listing agent’,
-ListAgentMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,
-ListAgentEmail : ‘Listing agent email’,
-CoListAgentKey : ‘Co-listing agent unique key’,
-CoListAgentFullName : ‘The full name of the co-listing agent’,
-CoListAgentMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,
-CoListAgentEmail : ‘Co-listing agent email’,
-ListAgentMlsId : ‘The local, well-known identifier for the member. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,
-ListOfficeKey : ‘Listing office unique key’,
-ListOfficeAOR : ‘The Office's Board or Association of REALTORS’,
-ListOfficeAORkey : ‘A system unique identifier. Specifically, in aggregation systems, the OfficeAORkey is the system unique identifier from the system that the record was retrieved. This may be identical to the related xxxId. This is a foreign key relating to the AOR's member management system in which the record was originated”,
-ListOfficeName : ‘The name of the listing office’,
-ListOfficeMlsId : ‘The local, well-known identifier. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,
-ListOfficePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,
-ListOfficeEmail : ‘The email address of the Listing Office’,
-	ListOfficeCity : ‘The city of the listing office’,
-ListOfficePostalCode : ‘The postal code of the office’,
-ListOfficeStateOrProvince : ‘The state or province in which the office is located’,
-ListOfficeAddress1 : ‘The street number, direction, name and suffix of the listing office’,
-ListOfficeAddress2 : ‘The unit/suite number of the office’,
-ListOfficeBrokerKey : ‘The MemberKey of the responsible/owning broker. This is a foreign key relating to the Member resource's MemberKey.’,
-ListBrokerFullName : ‘The full name of the listing broker’,
-ListBrokerMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,
-ListBrokerEmail : ‘Listing broker email’,
-OwnerName : ‘Name of the owner of the property being sold.’,
-OwnerAddress : ‘Address of the owner of the property being sold.’,
-OwnerPhone : ‘Mobile phone of the owner of the property being sold.’,
-OwnerEmail : ‘Email of the owner of the property being sold.’,
-BuyerOfficeKey : ‘A system unique identifier. Specifically, in aggregation systems, the Key is the system unique identifier from the system that the record was just retrieved. This may be identical to the related xxxId identifier, but the key is guaranteed unique for this record set.  This is a foreign key relating to the Office resource's OfficeKey.’,
-BuyerOfficeAOR : ‘The Buyer's Office's Board or Association of REALTORS.’,
-BuyerOfficeAORkey : ‘A system unique identifier. Specifically, in aggregation systems, the OfficeAORkey is the system unique identifier from the system that the record was retrieved. This may be identical to the related xxxId.  This is a foreign key relating to the AOR's member management system in which the record was originated.’,
-
-BuyerOfficeName : ‘The legal name of the brokerage representing the buyer.’,
-BuyerOfficeMlsId : ‘The local, well-known identifier. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,
-BuyerOfficePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens).  Other conventions should use the common local standard.  International numbers should be preceded by a plus symbol.’,
-BuyerOfficeEmail : ‘The email address of the Buyer's Office.’,
-BuyerOfficeCity : ‘The city of the office.’,
-BuyerOfficePostalCode : ‘The postal code of the office.’,
-BuyerOfficeStateOrProvince : ‘The state or province in which the office is located.’,
-BuyerOfficeAddress1 : ‘The street number, direction, name and suffix of the office.’,
-BuyerOfficeAddress2 : ‘The unit/suite number of the office.’,
-BuyerAgentKey : ‘Listing agent unique key’,
-BuyerAgentFullName : ‘The full name of the buyer's agent. (First Middle Last)’,
-BuyerAgentMlsId : ‘The local, well-known identifier. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,
-BuyerAgentMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,
-BuyerAgentEmail : ‘The email address of the Buyer's Agent.’,
-ListingId : ‘MLS Number, Listing Number’
+{<br />
+SourceSystemID : ‘Source system ID, required’,<br />
+PropertyUniversalID : ‘Global property id, required’,<br />
+UnparsedAddress : ‘Property unparsed address, required’,<br />
+InternetAddressDisplayYN : ‘Boolean flag’<br />
+Country : ‘Country name’,<br />
+City : ‘City name’,<br />
+PostalCode : ‘Property postal code’,<br />
+StateOrProvince : ‘Postal abbreviation for the state or province’,<br />
+StreetName : ‘Street name’,<br />
+StreetNumber  : ‘Street number (string)’,<br />
+StreetNumberNumeric : ‘Street number (numeric)’,<br />
+StreetSuffix  : ‘Street suffix’,<br />
+StreetSuffixModifier : ‘Unique street suffix’,<br />
+StreetDirPrefix : ‘The direction indicator’,<br />
+StreetDirSuffix : ‘The direction indicator’,<br />
+StreetAdditionalInfo : ‘’,<br />
+PropertyPhoto : ‘Link to property photo’,<br />
+ListAgentKey : ‘Listing agent unique key’,<br />
+ListAgentFullName : ‘The full name of the listing agent’,<br />
+ListAgentMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,<br />
+ListAgentEmail : ‘Listing agent email’,<br />
+CoListAgentKey : ‘Co-listing agent unique key’,<br />
+CoListAgentFullName : ‘The full name of the co-listing agent’,<br />
+CoListAgentMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,<br />
+CoListAgentEmail : ‘Co-listing agent email’,<br />
+ListAgentMlsId : ‘The local, well-known identifier for the member. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,<br />
+ListOfficeKey : ‘Listing office unique key’,<br />
+ListOfficeAOR : ‘The Office's Board or Association of REALTORS’,<br />
+ListOfficeAORkey : ‘A system unique identifier. Specifically, in aggregation systems, the OfficeAORkey is the system unique identifier from the system that the record was retrieved. This may be identical to the related xxxId. This is a foreign key relating to the AOR's member management system in which the record was originated”,<br />
+ListOfficeName : ‘The name of the listing office’,<br />
+ListOfficeMlsId : ‘The local, well-known identifier. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,<br />
+ListOfficePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,<br />
+ListOfficeEmail : ‘The email address of the Listing Office’,<br />
+ListOfficeCity : ‘The city of the listing office’,<br />
+ListOfficePostalCode : ‘The postal code of the office’,<br />
+ListOfficeStateOrProvince : ‘The state or province in which the office is located’,<br />
+ListOfficeAddress1 : ‘The street number, direction, name and suffix of the listing office’,<br />
+ListOfficeAddress2 : ‘The unit/suite number of the office’,<br />
+ListOfficeBrokerKey : ‘The MemberKey of the responsible/owning broker. This is a foreign key relating to the Member resource's MemberKey.’,<br />
+ListBrokerFullName : ‘The full name of the listing broker’,<br />
+ListBrokerMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,<br />
+ListBrokerEmail : ‘Listing broker email’,<br />
+OwnerName : ‘Name of the owner of the property being sold.’,<br />
+OwnerAddress : ‘Address of the owner of the property being sold.’,<br />
+OwnerPhone : ‘Mobile phone of the owner of the property being sold.’,<br />
+OwnerEmail : ‘Email of the owner of the property being sold.’,<br />
+BuyerOfficeKey : ‘A system unique identifier. Specifically, in aggregation systems, the Key is the system unique identifier from the system that the record was just retrieved. This may be identical to the related xxxId identifier, but the key is guaranteed unique for this record set.  This is a foreign key relating to the Office resource's OfficeKey.’,<br />
+BuyerOfficeAOR : ‘The Buyer's Office's Board or Association of REALTORS.’,<br />
+BuyerOfficeAORkey : ‘A system unique identifier. Specifically, in aggregation systems, the OfficeAORkey is the system unique identifier from the system that the record was retrieved. This may be identical to the related xxxId.  This is a foreign key relating to the AOR's member management system in which the record was originated.’,<br />
+BuyerOfficeName : ‘The legal name of the brokerage representing the buyer.’,<br />
+BuyerOfficeMlsId : ‘The local, well-known identifier. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,<br />
+BuyerOfficePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens).  Other conventions should use the common local standard.  International numbers should be preceded by a plus symbol.’,<br />
+BuyerOfficeEmail : ‘The email address of the Buyer's Office.’,<br />
+BuyerOfficeCity : ‘The city of the office.’,<br />
+BuyerOfficePostalCode : ‘The postal code of the office.’,<br />
+BuyerOfficeStateOrProvince : ‘The state or province in which the office is located.’,<br />
+BuyerOfficeAddress1 : ‘The street number, direction, name and suffix of the office.’,<br />
+BuyerOfficeAddress2 : ‘The unit/suite number of the office.’,<br />
+BuyerAgentKey : ‘Listing agent unique key’,<br />
+BuyerAgentFullName : ‘The full name of the buyer's agent. (First Middle Last)’,<br />
+BuyerAgentMlsId : ‘The local, well-known identifier. This value may not be unique, specifically in the case of aggregation systems, this value should be the identifier from the original system.’,<br />
+BuyerAgentMobilePhone : ‘North American 10 digit phone numbers should be in the format of ###-###-#### (separated by hyphens). Other conventions should use the common local standard. International numbers should be preceded by a plus symbol.’,<br />
+BuyerAgentEmail : ‘The email address of the Buyer's Agent.’,<br />
+ListingId : ‘MLS Number, Listing Number’<br />
 }
 
 Response: 
@@ -106,12 +105,11 @@ If property successfully updated client will receive 200 HTTP code with object {
 
 **Body: **
 
-```javascript
-{
-	SourceSystemID : ‘Source system ID, required’,
-	PropertyUniversalID : ‘Global property id, required’,
-}
-```
+{<br />
+	SourceSystemID : ‘Source system ID, required’,<br />
+	PropertyUniversalID : ‘Global property id, required’,<br />
+}<br />
+
 
 Response: 
 If property successfully fetched client will receive 200 HTTP code with property object, else 500 HTTP code with detailed error description 
@@ -122,14 +120,12 @@ If property successfully fetched client will receive 200 HTTP code with property
 `DELETE`
 
 **Body:**
+ 
+{<br />
+	SourceSystemID : ‘Source system ID, required’,<br />
+	PropertyUniversalID : ‘Global property id, required’,<br />
+}<br />
 
-```javascript 
-{
-	SourceSystemID : ‘Source system ID, required’,
-	PropertyUniversalID : ‘Global property id, required’,
-}
-
-```
 
 Response : 
 If property successfully removed client will receive 200 HTTP code with object {status: 'Property successfully removed'}, else 500 HTTP code with detailed error description 
