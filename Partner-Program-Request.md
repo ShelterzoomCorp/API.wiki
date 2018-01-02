@@ -1,3 +1,5 @@
+_This is an alternative process to the regular submission using ShelterZoom website._
+
 * **URL**
 https://us-central1-shelterzoom.cloudfunctions.net/api/request
 
