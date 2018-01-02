@@ -9,23 +9,23 @@ none
 
 *  **Body**
 
-      `  {`
-        `"companyName" : "Test company",` 
-// Name of company. **Required**
-	`"companyWebsite" : "test.com",` 
-// Company website. **Required**
-	`"contactPhone": 123456789,`
-// User phone
-	`"contactPerson": "Pavel",` 
-// User name
-	`"contactEmail": "email@mail.com",` 
-// User email. **Required **
-	`"supportRequired" : Possible values “yes”, “no”, “not sure”`
-	`“sourceSystemId” : ‘test123’,` 
-// SourceSystemId is your Unique Identifier -- RESO OUID which is OrganizationUniqueId of the Source record provider. **Required** 
-	`"noSourceSystemId" : true` 
-// If company doesn't have sourceSystemId this field is required
-        `}`
+      `  {` <br />
+        `"companyName" : "Test company",` <br />
+// Name of company. **Required**<br />
+	`"companyWebsite" : "test.com",` <br />
+// Company website. **Required**<br />
+	`"contactPhone": 123456789,` <br />
+// User phone<br />
+	`"contactPerson": "Pavel",` <br />
+// User name<br />
+	`"contactEmail": "email@mail.com",` <br /> 
+// User email. **Required **<br />
+	`"supportRequired" : Possible values “yes”, “no”, “not sure”` <br />
+	`“sourceSystemId” : ‘test123’,` <br />
+// SourceSystemId is your Unique Identifier -- RESO OUID which is OrganizationUniqueId of the Source record provider. **Required** <br />
+	`"noSourceSystemId" : true`<br /> 
+// If company doesn't have sourceSystemId this field is required<br />
+        `}`<br />
 
 * **Success Response:**
  * **Code:** 200 <br />
