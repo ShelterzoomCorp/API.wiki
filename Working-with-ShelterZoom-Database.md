@@ -17,14 +17,13 @@
 
 **Body:**
 
-``
 {
-	SourceSystemID : ‘Source system ID, required’,
-	PropertyUniversalID : ‘Global property id, required’,
-	UnparsedAddress : ‘Property unparsed address, required’,
-	InternetAddressDisplayYN : ‘Boolean flag’
-	Country : ‘Country name’,
-	City : ‘City name’,
+SourceSystemID : ‘Source system ID, required’,
+PropertyUniversalID : ‘Global property id, required’,
+UnparsedAddress : ‘Property unparsed address, required’,
+InternetAddressDisplayYN : ‘Boolean flag’
+Country : ‘Country name’,
+City : ‘City name’,
 PostalCode : ‘Property postal code’,
 StateOrProvince : ‘Postal abbreviation for the state or province’,
 StreetName : ‘Street name’,
@@ -85,7 +84,6 @@ BuyerAgentMobilePhone : ‘North American 10 digit phone numbers should be in th
 BuyerAgentEmail : ‘The email address of the Buyer's Agent.’,
 ListingId : ‘MLS Number, Listing Number’
 }
-```
 
 Response: 
 If property successfully added client will receive 200 HTTP code with object { status : Property successfully added}, else 500 HTTP code with detailed error description  
