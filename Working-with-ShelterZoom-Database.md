@@ -84,19 +84,33 @@ BuyerAgentEmail : ‘The email address of the Buyer's Agent.’,<br />
 ListingId : ‘MLS Number, Listing Number’<br />
 }
 
-Response: 
-If property successfully added client will receive 200 HTTP code with object { status : Property successfully added}, else 500 HTTP code with detailed error description  
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{status : "Property successfully added"}`
+ 
+* **Error Response:**
+
+  * **Code:** 500 <br />
+    **Content:** `{ error : "description" }`
+
 
 # Update property
 
 **Request type: **
 `PUT`
 
-Body: 
+**Body:** 
 `Same as when creating property`
 
-Response: 
-If property successfully updated client will receive 200 HTTP code with object { status : Property successfully updated}, else 500 HTTP code with detailed error description 
+**Response: **
+  * **Code:** 200 <br />
+    **Content:** `{status : "Property successfully updated"}`
+ 
+* **Error Response:**
+
+  * **Code:** 500 <br />
+    **Content:** `{ error : "description" }`
 
 # Get property
 
@@ -110,9 +124,14 @@ If property successfully updated client will receive 200 HTTP code with object {
 	PropertyUniversalID : ‘Global property id, required’,<br />
 }<br />
 
+**Response: **
+  * **Code:** 200 <br />
+    **Content:** `{status : "Property object"}`
+ 
+* **Error Response:**
 
-Response: 
-If property successfully fetched client will receive 200 HTTP code with property object, else 500 HTTP code with detailed error description 
+  * **Code:** 500 <br />
+    **Content:** `{ error : "description" }`
 
 # Delete property
 
@@ -126,6 +145,13 @@ If property successfully fetched client will receive 200 HTTP code with property
 	PropertyUniversalID : ‘Global property id, required’,<br />
 }<br />
 
+**Response: **
+  * **Code:** 200 <br />
+    **Content:** `{status : "Property successfully removed"}`
+ 
+* **Error Response:**
 
-Response : 
-If property successfully removed client will receive 200 HTTP code with object {status: 'Property successfully removed'}, else 500 HTTP code with detailed error description 
+  * **Code:** 500 <br />
+    **Content:** `{ error : "description" }`
+
+
