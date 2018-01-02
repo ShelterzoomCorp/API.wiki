@@ -1,1 +1,0 @@
-A Pioneer Real Estate Online Offer and Acceptance Solution based on Ethereum Blockchain.
