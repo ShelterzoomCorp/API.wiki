@@ -19,7 +19,7 @@ none
 	`"contactPerson": "Pavel",` <br />
 // User name<br />
 	`"contactEmail": "email@mail.com",` <br /> 
-// User email. **Required **<br />
+// User email. **Required** <br />
 	`"supportRequired" : Possible values “yes”, “no”, “not sure”` <br />
 	`“sourceSystemId” : ‘test123’,` <br />
 // SourceSystemId is your Unique Identifier - RESO OUID which is OrganizationUniqueId of the Source record provider.  **Required** <br />
