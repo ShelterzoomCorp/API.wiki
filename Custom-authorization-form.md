@@ -4,16 +4,18 @@ Your custom form will need to authorize using [SDK Firebase for js](https://gith
 
 Use the following parameters to connect to ShelterZoom Property DataBase:
 
-`<script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>`
-`<script>`
-  `// Initialize Firebase`
-  `var config = {`
-    `apiKey: "AIzaSyCwNcgMsAJV-uKlqOJ1QuqLwhRBdaFIQGk",`
-    `authDomain: "shelterzoom.firebaseapp.com",`
-    `databaseURL: "https://shelterzoom.firebaseio.com",`
-    `projectId: "shelterzoom",`
-    `storageBucket: "shelterzoom.appspot.com",`
-    `messagingSenderId: "890385557670"`
-  `};`
-  `firebase.initializeApp(config);`
-`</script>`
+```javascript
+<script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+<script>
+  // Initialize Firebase
+  var config = {
+    apiKey: "AIzaSyCwNcgMsAJV-uKlqOJ1QuqLwhRBdaFIQGk",
+    authDomain: "shelterzoom.firebaseapp.com",
+    databaseURL: "https://shelterzoom.firebaseio.com",
+    projectId: "shelterzoom",
+    storageBucket: "shelterzoom.appspot.com",
+    messagingSenderId: "890385557670"
+  };
+  firebase.initializeApp(config);
+</script>
+```
