@@ -2,7 +2,7 @@
 ‘https://us-central1-shelterzoom.cloudfunctions.net/api’
 
 **Authorization:** 
-`Bearer authorization via header with special token (см. Выше "a10dd8d6-5cfd-47fa-83fd-00b1d2a34123")`
+`Bearer authorization via header with special token (see "Getting API Key section": "a10dd8d6-5cfd-47fa-83fd-00b1d2a34123")`
 
 **Content-Type:**
 `application/x-www-form-urlencoded or application/json`
