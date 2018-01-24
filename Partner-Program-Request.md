@@ -24,7 +24,7 @@ none
 // User email. **Required** <br />
 	`"supportRequired" : Possible values “yes”, “no”, “not sure”` <br />
 	`“sourceSystemId” : ‘test123’,` <br />
-// SourceSystemId is your Unique Identifier - RESO OUID which is OrganizationUniqueId of the Source record provider.  **Required** <br />
+// SourceSystemId is your Unique Identifier which you set up when registering in ShelterZoom system.  **Required** <br />
 	`"noSourceSystemId" : true`<br /> 
 // If company doesn't have sourceSystemId this field is required <br />
         `}`<br />
