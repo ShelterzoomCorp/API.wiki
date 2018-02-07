@@ -40,4 +40,6 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.)
 `</div>`
 
 * Widget <div> with partner SourceSystemID `<div id="SHZContainer" data-source="$sourceSystemID" data-mode="offer"></div>`, a bundle code: `<script src="https://shelterzoom.firebaseapp.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>` 
-This `<div>` and `<script>` are added at the http://shelterzoom.com/widgetpage/?ssid=$sourceSystemID page. NOTE! In this way we need to add data-mode="offer" to the widget `<div>`
+This `<div>` and `<script>` are added at the http://shelterzoom.com/widgetpage/?ssid=$sourceSystemID page. 
+
+NOTE! In this way we need to add data-mode="offer" to the widget `<div>`
