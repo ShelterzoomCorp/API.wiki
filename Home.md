@@ -16,13 +16,14 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.) be
 * Button `<div> with correlating 'propertyId'` 
 
 
-```<div class="SHZOfferButton"```
-    ```propertyId="$propertyID" // mandatory```
-    ```propertyAddress="$propertyAddress" // mandatory```
-                      ```propertyPhoto="$propertyPhoto"```
-    ```agentName="$AgentName"```
-    ```agentPhone="$agentPhone"```
-    ```agentEmail="$agentEmail"></div>```
+```javascript
+    <div class="SHZOfferButton"
+    propertyId="$propertyID" // mandatory
+    propertyAddress="$propertyAddress" // mandatory
+    propertyPhoto="$propertyPhoto"
+    agentName="$AgentName"
+    agentPhone="$agentPhone"
+    agentEmail="$agentEmail"></div>```
 
 * Widget `<div> with partner SourceSystemID <div id="SHZContainer" data-source="$sourceSystemID"></div>`
 This `<div>` need to be added somewhere at the end of the page (footer, etc.)
