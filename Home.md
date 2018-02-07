@@ -4,11 +4,11 @@ There are three ways to integrate a Widget into your Website.
 
 1) Usual way: if properties is already added to ShelterZoom Database. Add on __each property page__ the following:
 
-    * Button `<div>` with correlating 'propertyId'  `<div class="SHZOfferButton" propertyId="$propertyID"></div>`</li>
+  * Button `<div>` with correlating 'propertyId'  `<div class="SHZOfferButton" propertyId="$propertyID"></div>`</li>
 
-    * Widget `<div>` with your SourceSystemID `<div id="SHZContainer" data-source="$sourceSystemID"></div>`.  This `<div>` need to be added somewhere at the end of the page (footer, etc.) because the widget intended view is in the right bottom corner of the page
+  * Widget `<div>` with your SourceSystemID `<div id="SHZContainer" data-source="$sourceSystemID"></div>`.  This `<div>` need to be added somewhere at the end of the page (footer, etc.) because the widget intended view is in the right bottom corner of the page
 
-    * Add a bundle code: `<script src="https://shelterzoom.firebaseapp.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>`
+  * Add a bundle code: `<script src="https://shelterzoom.firebaseapp.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>`
 
 2) Manually: if there is no way to add properties to ShelterZoom Database. Add on __each property page__ the following (property will be automatically created in DB from button attributes)
 
