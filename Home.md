@@ -28,8 +28,8 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.)
   * Add a bundle code: `<script src="https://shelterzoom.firebaseapp.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>`
 
 3) If there is no way to add properties to ShelterZoom Database as well as there is no way to add “offerButton” on the property page, then add a button with the following attributes to any page of website (e.g.Home page). After clicking on it the new popup window will be opened with an empty offer form. A new property will be created in DB after filling the form.
-<ul>
-<li>Button `<div>` without 'propertyId'. Your SourceSystemID must be added to window.open link
+
+  * Button `<div>` without 'propertyId'. Your SourceSystemID must be added to window.open link
 
 ```html
      <div class="SHZOfferButton" 
@@ -39,5 +39,3 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.)
        </a>
       </div>
 ```
-</li>
-</ul>
