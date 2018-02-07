@@ -23,7 +23,7 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.) be
     propertyPhoto="$propertyPhoto"
     agentName="$AgentName"
     agentPhone="$agentPhone"
-    agentEmail="$agentEmail"></div>```
+    agentEmail="$agentEmail"></div> ```
 
 * Widget `<div> with partner SourceSystemID <div id="SHZContainer" data-source="$sourceSystemID"></div>`
 This `<div>` need to be added somewhere at the end of the page (footer, etc.)
