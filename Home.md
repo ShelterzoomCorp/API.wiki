@@ -34,7 +34,7 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.)
 ```html
      <div class="SHZOfferButton" 
      style="display: inline-block; background-color: transparent; margin: 10px; width: 120px; height: 120px; border-radius: 60px; box-shadow: 0 1px 10px 0px rgba(0,0,0,0.2); cursor: pointer; vertical-align: middle; text-align: center;">
-       <a onclick="window.open('http://shelterzoom.com/widgetpage/ssid=$sourceSystemID','targetWindow',`toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes,width=420,height=560`); return false;" href="#">
+       <a onclick="window.open('http://shelterzoom.com/widgetpage/?ssid=$sourceSystemID','targetWindow',`toolbar=no,status=no,menubar=no,scrollbars=yes,resizable=yes,width=420,height=560`); return false;" href="#">
          <img src="https://shelterzoom.firebaseapp.com/btn_offer.png" alt="Offer now" style=”width: 100%; height: auto;” />
        </a>
       </div>
