@@ -115,6 +115,7 @@
   * **Code:** 500 <br />
     **Content:** `{ error : "description" }`
 
+
 # Create or update properties
 
 **Endpoint:** 
@@ -139,8 +140,7 @@
  //Other fields are optional. Full list of supported fields defined at Create property section<br />
 }
 
-**Response : **
-
+**Response:**
 * **Success Response:**
 
   * **Code:** 200 <br />
