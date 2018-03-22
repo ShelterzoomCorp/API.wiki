@@ -126,24 +126,24 @@
 **Body:**
 
 {<br />
-	**SourceSystemID :** ‘Source system ID’, required,<br />
-	**properties :** ‘Non empty array, which contains **property**’, required,<br />
+ **SourceSystemID :** ‘Source system ID’, required,<br />
+ **properties :** ‘Non empty array, which contains **property**’, required,<br />
 }
 
 **Property :** 
 
 {<br />
-	**PropertyUniversalID :** ‘Global property id’, required,<br />
-	**UnparsedAddress :** ‘Property unparsed address’, required,<br />
-	…
-	//Other fields are optional. Full list of supported fields defined at Create property section<br />
+ **PropertyUniversalID :** ‘Global property id’, required,<br />
+ **UnparsedAddress :** ‘Property unparsed address’, required,<br />
+ …<br />
+ //Other fields are optional. Full list of supported fields defined at Create property section<br />
 }
 
 **Response : **
 
 * **Success Response:**
 
-* **Code:** 200 <br />
+  * **Code:** 200 <br />
     **Content:** `{created: [‘id1’, ‘id2’, ...], updated : [‘id3’, ‘id4’, ...], errors : [{PropertyUniversalID : ‘id5, error : ‘Error description’’}, ...]}`
  
 * **Error Response:**
