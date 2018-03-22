@@ -27,7 +27,7 @@
 **PostalCode :** ‘Property postal code’,<br />
 **StateOrProvince :** ‘Postal abbreviation for the state or province’,<br />
 **StreetName :** ‘Street name’,<br />
-**StreetNumber  **: ‘Street number (string)’,<br />
+**StreetNumber  :** ‘Street number (string)’,<br />
 **StreetNumberNumeric :** ‘Street number (numeric)’,<br />
 **StreetSuffix  :** ‘Street suffix’,<br />
 **StreetSuffixModifier :** ‘Unique street suffix’,<br />
@@ -105,6 +105,8 @@
 
 **Response:**
 
+* **Success Response:**
+
   * **Code:** 200 <br />
     **Content:** `{status : "Property successfully updated"}`
  
@@ -123,21 +125,23 @@
 
 **Body:**
 
-{</br>
-	**SourceSystemID :** ‘Source system ID’, required,</br>
-	**properties :** ‘Non empty array, which contains **property**’, required,</br>
+{<br />
+	**SourceSystemID :** ‘Source system ID’, required,<br />
+	**properties :** ‘Non empty array, which contains **property**’, required,<br />
 }
 
 **Property :** 
 
-{</br>
-	**PropertyUniversalID :** ‘Global property id’, required,</br>
-	**UnparsedAddress :** ‘Property unparsed address’, required,</br>
+{<br />
+	**PropertyUniversalID :** ‘Global property id’, required,<br />
+	**UnparsedAddress :** ‘Property unparsed address’, required,<br />
 	…
-	//Other fields are optional. Full list of supported fields defined at Create property section</br>
+	//Other fields are optional. Full list of supported fields defined at Create property section<br />
 }
 
 **Response : **
+
+* **Success Response:**
 
 * **Code:** 200 <br />
     **Content:** `{created: [‘id1’, ‘id2’, ...], updated : [‘id3’, ‘id4’, ...], errors : [{PropertyUniversalID : ‘id5, error : ‘Error description’’}, ...]}`
