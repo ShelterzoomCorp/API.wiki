@@ -113,6 +113,33 @@
   * **Code:** 500 <br />
     **Content:** `{ error : "description" }`
 
+# Create or update properties
+
+**Endpoint:** 
+‘properties’
+
+**Request type:** 
+`POST`
+
+**Body:**
+{</br>
+	**SourceSystemID :** ‘Source system ID’, required,</br>
+	**properties :** ‘Non empty array, which contains **property**’, required,</br>
+}</br>
+
+**Property :** 
+{</br>
+	**PropertyUniversalID :** ‘Global property id’, required,</br>
+	**UnparsedAddress :** ‘Property unparsed address’, required,</br>
+	…
+	//Other fields are optional. Full list of supported fields defined at Create property section</br>
+}</br>
+
+**Response : **
+
+If properties successfully created or updated client will receive 200 HTTP code with object, which contains statistic {created: [‘id1’, ‘id2’, ...], updated : [‘id3’, ‘id4’, ...], errors : [{PropertyUniversalID : ‘id5, error : ‘Error description’’}, ...]}, else 500 HTTP code with detailed error description 
+
+
 # Get property
 
 **Request type:**
