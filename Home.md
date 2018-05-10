@@ -1,8 +1,9 @@
 Welcome to the API wiki!
 
-There are three ways to integrate a Widget into your Website. 
+There are three ways to integrate the widget to your website. 
 
-1) Usual way: if properties is already added to ShelterZoom Database. Add on __each property page__ the following:
+1) **First**: if properties are already added to ShelterZoom database, add the following to
+the property page:
 
   * Button `<div>` with correlating 'propertyId'  `<div class="SHZOfferButton" propertyId="$propertyID"></div>`</li>
 
@@ -10,7 +11,9 @@ There are three ways to integrate a Widget into your Website.
 
   * Add a bundle code: `<script src="https://widget.shelterzoom.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>`
 
-2) Manually: if there is no way to add properties to ShelterZoom Database. Add on __each property page__ the following (property will be automatically created in DB from button attributes)
+2) **Second**:​ This is recommended if properties cannot be added to ShelterZoom
+database. 
+Add the following to the property page (property will be automatically created in DB from button attributes)
 
   * Button `<div> with correlating 'propertyId'`
 ```html
@@ -27,7 +30,10 @@ This `<div>` need to be added somewhere at the end of the page (footer, etc.)
 
   * Add a bundle code: `<script src="https://widget.shelterzoom.com/assets/main.bundle.js" charset="UTF-8" async="true" defer="true"></script>`
 
-3) If there is no way to add properties to ShelterZoom Database as well as there is no way to add “offerButton” on the property page, then add a button with the following attributes to any page of website (e.g.Home page). After clicking on it the new popup window will be opened with an empty offer form. A new property will be created in DB after filling the form.
+3) **Third**:​ Recommended if: a) properties cannot be added to ShelterZoom database, and
+b) OFFER button cannot be added to property page. 
+Add a button with the following attributes to any page of website (e.g.Home page). After clicking  on the button, a
+pop-up window will open with an empty offer form. A new property will be created in DB after filling the form.
 
   * Button `<div>` without 'propertyId'. Your SourceSystemID must be added to window.open link
 
